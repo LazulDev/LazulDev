@@ -1,40 +1,35 @@
-# Hi there, I'm Meri (she/her) 🖐
+## Hey, hey! 👋 Welcome to my lil' lab!
 
-> Welcome to my GitHub profile. I'm María aka Meri (she/her), a passionate developer always looking to learn and create new things. Feel free to explore my repositories and check out my latest projects!
+I'm a software engineering enthusiast who loves building things with code. I'm passionate about understanding the *why* behind things, diving deep into underlying principles, and applying best practices to create robust and elegant solutions.
 
-Let's connect! 😊
+Feel free to have a look around my repositories and check out my latest projects!
 
-## Technologies 💎
+---
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-%237d0633?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-%23ed6663?logo=javascript&logoColor=whitesmoke)
-![Angular](https://img.shields.io/badge/-Angular-%234e89ae?logo=angular&logoColor=whitesmoke)
-![HTML5](https://img.shields.io/badge/-HTML5-%23ffa372?logo=html5&logoColor=%23290001)
-![Git](https://img.shields.io/badge/-Git-%237d0633?logo=git&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-%23ed6663?logo=CSS3&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-%234e89ae?logo=node.js&logoColor=whitesmoke)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-%23ffa372?logo=bootstrap&logoColor=%23290001)
+## 🛠️ Technologies I work with
 
-## Tech related interests 🌸
+Here are some of the tools and technologies I use in my day-to-day work:
 
-Software Engineering, Best Practices, undestanding why things are done -in depth concepts.
-Testing, functional and reactive programming.
-Software architecture.
-JavaScript 💛 TypeScript 💙 Angular ❤️
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.io/)
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Micronaut](https://img.shields.io/badge/Micronaut-4B8BBE?style=for-the-badge&logo=micronaut&logoColor=white)](https://micronaut.io/)
 
-## Working on 📑
+## 🤓 Get to know me
 
-Check my [twitter account](https://twitter.com/LazulDev) 🤓 
+### **As a developer I am...**
+- 🏗️ **Obsessed with code quality:** I love designing scalable and maintainable architectures. I'm always exploring new tools and approaches — like DDD and design patterns — to build software that stands the test of time... *and stakeholders indecision.* (Ahem, we've all been there.)
+- 💡 **A curious mind:** Thinking outside the box? That's my default mode. Give me a challenge I've never seen before, and I'll dive headfirst into it. Curiosity drives me more than almost anything else.
+- 🧠 **A knowledge seeker:** I can't help but dig deep until I really understand how things work — from the big picture down to the smallest detail.
 
+### **Tech-related spare time hobbies**
+- 🤖 **AI & Agents:** Currently tinkering with AI workflows and agent-based systems — super exciting stuff!
+- ⌨️ **Ergo Corne keyboard:** What could go wrong? Your time is over, tendinitis. (Spoiler: I'm still figuring it out, but my wrists are already thanking me.)
 
-## About me 🍵
+### **Things I cget rid of...**
+- 📚 **Continuous Learning:** It's not just a habit — it's a personality trait at this point.
+- 😄 **Goofiness:** If you've read this far, you've probably noticed. And if you haven't... well, read it again. _*cof, cof*_
 
-I consider myself a passionate person about my work, confident and detail oriented. I am also curious, greatly imaginative and above all, I am a cheerful, energetic and helpful person.
+---
 
-Fun fact: I practice touch typing from time to time, my personal best is [89 wpm](https://10fastfingers.com/share-badge/5_CL) ✨
-
-## How to reach me 🍻
-
-<a href="https://www.linkedin.com/in/mariasanchezcarvajal/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-%234e89ae?logo=linkedin&logoColor=whitesmoke"></a>
-
-<a href="mailto:lazul@duck.com" target="_blank"><img alt="Email" src="https://img.shields.io/badge/-Email-%23c26565?logo=gmail&logoColor=white"></a>
+**Thanks for stopping by!** If any project catches your interest, feel free to explore it, leave a star ⭐, or even contribute. All feedback is welcome!
