@@ -26,7 +26,7 @@ Here are some of the tools and technologies I use in my day-to-day work:
 - 🤖 **AI & Agents:** Currently tinkering with AI workflows and agent-based systems — super exciting stuff!
 - ⌨️ **Ergo Corne keyboard:** What could go wrong? Your time is over, tendinitis. (Spoiler: I'm still figuring it out, but my wrists are already thanking me.)
 
-### **Things I cget rid of...**
+### **Things I can't get rid of...**
 - 📚 **Continuous Learning:** It's not just a habit — it's a personality trait at this point.
 - 😄 **Goofiness:** If you've read this far, you've probably noticed. And if you haven't... well, read it again. _*cof, cof*_
 
